@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petición de servicios</title>
+</head>
+<body>
+    <header>
+        <h1>Petición de servicios</h1>
+    </header>
+    <form action="" method="post">
+        <fieldset>
+            <legend>Datos de contacto</legend>
+            <label for="nombre">Nombre:</label>
+            <input type="text" placeholder="Tu nombre" name="nombre" id="nombre">
+            <br><br>
+            <label for="apellidos">Apellidos:</label>
+            <input type="text" placeholder="Tus apellidos" name="apellidos" id="apellidos">
+            <br><br>
+            <label for="correoelectronico">Correo electrónico:</label>
+            <input type="email" placeholder="hola@dominio.com" name="correoelectronico" id="correoelectronico" required>
+            <br><br>
+            <label for="empresa">Empresa / Proyecto:</label>
+            <input type="text" placeholder="Tu empresa" name="empresa" id="empresa">
+            <br><br>
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" name="telefono" id="telefono" placeholder="+34 666 666 666">
+            <br><br>
+            <label for="sitioweb">Sitio web:</label>
+            <input type="url" placeholder="https://www.tusitioweb.com" name="sitioweb" id="sitioweb">
+            <br>
+            <p>¿Cómo me has conocido?</p>
+            <select name="conocido">
+                <option value="instagram">Instagram</option>
+                <option value="linkedin">LinkedIn</option>
+                <option value="recomendación">Recomendación</option>
+                <option value="otro">Otro</option>
+            </select>
+
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Servicios solicitados</legend>
+            <p>¿Qué servicios te interesan?</p>
+            <input type="checkbox" name="servicio1" id="servicio1">
+            <label for="servicio1">Diseño gráfico</label>
+            <br>
+            <input type="checkbox" name="servicio2" id="servicio2">
+            <label for="servicio2">Desarrollo web</label>
+            <br>
+            <input type="checkbox" name="servicio3" id="servicio3">
+            <label for="servicio3">Comunicación audiovisual</label>
+            <br><br>
+            <label for="mensaje">Cuéntame más sobre tu proyecto:</label>
+            <br>
+            <textarea name="mensaje" id="mensaje" cols="30" rows="10" placeholder="Escribe aquí tu mensaje..."></textarea>
+        </fieldset>
+            <fieldset>
+                <legend>Marca</legend>
+                <label for="marca">¿A qué se dedica tu marca?</label>
+                <br><textarea name="marca" id="marca" cols="40" rows="2" placeholder="Escribe aquí tu mensaje..."></textarea>
+                <br><br>
+                <label for="marca">¿Cuál es tu público objetivo?</label>
+                <br><textarea name="marca1" id="marca1" cols="40" rows="2" placeholder="Escribe aquí tu mensaje..."></textarea>
+                <br><br>
+                <label for="marca">¿Tienes manual de identidad visual?</label>
+                <br>Selccionar archivo: <input type="file" name="manual" id="manual" accept=".pdf,.doc,.png,.jpg,.jpeg">
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferencias de contacto</legend>
+                <p>¿Cómo prefieres que te contacte?</p>
+                <input type="radio" name="contacto" id="contactoemail" value="email" checked>
+                <label for="contactoemail">Correo electrónico</label>
+                <br>
+                <input type="radio" name="contacto" id="contactotel" value="telefono">
+                <label for="contactotel">Teléfono</label>
+            </fieldset>
+
+<input type="submit" value="Enviar solicitud">
+    </form>
+    
+</body>
+</html>
